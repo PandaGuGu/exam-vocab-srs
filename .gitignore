@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 依赖 / 构建（本项目零依赖，留作保险）
+node_modules/
+dist/
+
+# 本地测试与临时文件
+*.log
+*.bak
+_t*.js
+_check.js
+_store.json
