@@ -7,9 +7,7 @@ Turn past exam papers into long-term vocabulary.
 
 一个**单文件、零依赖、纯离线**的备考词汇记忆工具。导入你做过的那篇阅读理解，它会把里面的生词挑出来，按遗忘曲线排好复习计划——不是再给你一份从 A 背到 Z 的词表。
 
-> 在线试用：https://pandagugu.github.io/exam-vocab-srs/ （启用 GitHub Pages 后生效）
->
-> 也可以直接下载 `index.html` 双击打开，全程不需要联网。
+**[▶ 在线试用](https://pandagugu.github.io/exam-vocab-srs/)** · 也可以下载 `index.html` 双击打开，全程不需要联网。
 
 <!-- 截图：把录屏转成 docs/demo.gif（或 png），然后取消下面这行注释 -->
 <!-- ![demo](docs/demo.png) -->
